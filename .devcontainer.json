@@ -1,0 +1,48 @@
+{
+	"name": "poc golang",
+	"dockerComposeFile": [
+		"./docker-compose.yml"
+	],
+	"service": "poc-golang",
+	// Set *default* container specific settings.json values on container create.
+	"customizations": {
+		"vscode": {
+			// Set *default* container specific settings.json values on container create.
+			"settings": {
+				"terminal.integrated.profiles.linux": {
+					"bash": {
+						"path": "/bin/bash"
+					}
+				},
+				"terminal.integrated.defaultProfile.linux": "bash",
+
+				// git menu setting
+				"git.allowNoVerifyCommit": true,
+			},
+			// Add the IDs of extensions you want installed when the container is created.
+			"extensions": [
+				"ms-ceintl.vscode-language-pack-ja",
+                "golang.go",
+				"eamodio.gitlens",
+				"mhutchie.git-graph",
+				"redhat.vscode-yaml",
+				"hediet.vscode-drawio",
+				"oderwat.indent-rainbow",
+				"aaron-bond.better-comments",
+				"mechatroner.rainbow-csv",
+				"ryu1kn.partial-diff",
+				"pkief.material-icon-theme",
+				"mitchdenny.ecdc",
+				"ms-vsliveshare.vsliveshare"
+			]
+		}
+	},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	"forwardPorts": [
+	],
+	// "postCreateCommand": "",
+	// "postAttachCommand": "",
+	"workspaceFolder": "/workspace",
+	"overrideCommand": true
+}
